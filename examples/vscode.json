@@ -1,0 +1,5 @@
+{
+  "servers": {
+    "serpbit": { "type": "http", "url": "https://api.serpbit.com/mcp" }
+  }
+}

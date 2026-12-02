@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "serpbit": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://api.serpbit.com/mcp", "--header", "Authorization:${AUTH_HEADER}"],
+      "env": { "AUTH_HEADER": "Bearer sb_live_..." }
+    }
+  }
+}

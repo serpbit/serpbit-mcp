@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.serpbit/mcp",
+  "title": "Serpbit",
+  "description": "Google Search, Shopping, Maps and AI Mode as data, plus a stealth cloud browser, for AI agents.",
+  "version": "1.1.0",
+  "websiteUrl": "https://serpbit.com/docs/#mcp",
+  "icons": [
+    { "src": "https://serpbit.com/favicon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] },
+    { "src": "https://serpbit.com/icon-192.png", "mimeType": "image/png", "sizes": ["192x192"] }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.serpbit.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "An API key, for clients that cannot sign in with OAuth.",
+          "value": "Bearer {api_key}",
+          "isRequired": false,
+          "isSecret": true,
+          "variables": {
+            "api_key": {
+              "description": "A key from https://app.serpbit.com/keys",
+              "isRequired": true,
+              "isSecret": true,
+              "placeholder": "sb_live_..."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
