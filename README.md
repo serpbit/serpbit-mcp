@@ -1,8 +1,8 @@
 # Serpbit MCP server
 
 Google search results and a cloud browser as tools for AI agents. The server is hosted: you connect to
-`https://api.serpbit.com/mcp` (Streamable HTTP) and install nothing. This repository has the connection examples and
-the registry manifest. The server's code is not here.
+`https://api.serpbit.com/mcp` (Streamable HTTP) and install nothing. This repository has the connection examples, the
+registry manifest, a Gemini CLI extension and an agent skill. The server's code is not here.
 
 - Docs: https://serpbit.com/docs/#mcp
 - Official MCP Registry: `com.serpbit/mcp`
@@ -23,6 +23,7 @@ Google, as Markdown by default or JSON with `format: "json"`:
 | `google_maps` | Places from Google Maps with address, rating and hours |
 | `google_autocomplete` | Google's search suggestions |
 | `google_ai_mode` | Google AI Mode's answer with its sources |
+| `google_resolve_links` | The real addresses of the links a `google_search` or `google_news` answer left on Google's redirect; free |
 
 The browser: headful Chrome or Firefox on a residential connection in the country you pick.
 
@@ -82,6 +83,15 @@ VS Code (`.vscode/mcp.json`):
 }
 ```
 
+Gemini CLI (adds the server and the skill below):
+
+```sh
+gemini extensions install https://github.com/serpbit/serpbit-mcp
+# then /mcp auth serpbit in Gemini CLI to sign in
+```
+
+Kiro: [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=serpbit&config=%7B%22url%22%3A%22https%3A%2F%2Fapi.serpbit.com%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
 Clients that only start local commands over stdio (Cline, Claude Desktop's config file, older clients) can reach it
 through [mcp-remote](https://www.npmjs.com/package/mcp-remote) with a key from https://app.serpbit.com/keys:
 
@@ -99,6 +109,15 @@ through [mcp-remote](https://www.npmjs.com/package/mcp-remote) with a key from h
 
 More in [examples/](examples/).
 
+## Skill
+
+[skills/serpbit/SKILL.md](skills/serpbit/SKILL.md) tells an agent which tool fits a task, how paging and link resolving
+work, when to use the browser and what each call costs. To add it to an agent that reads Agent Skills:
+
+```sh
+npx skills add serpbit/serpbit-mcp
+```
+
 ## Price
 
 Google tools cost what the API call of the same name costs. The free plan has 1,000 credits a month with no card; a
@@ -107,4 +126,4 @@ try. Plans: https://serpbit.com/pricing/
 
 ## Support
 
-support@serpbit.com, or an issue in this repository.
+support@serpbit.com, or an issue in this repository. Privacy policy: https://serpbit.com/privacy/

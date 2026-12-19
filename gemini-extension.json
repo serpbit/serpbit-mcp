@@ -1,0 +1,11 @@
+{
+  "name": "serpbit",
+  "version": "1.1.0",
+  "description": "Google Search, News, Shopping, Maps and AI Mode as data, plus a real browser for pages that block plain requests. Hosted MCP server, sign in with OAuth.",
+  "mcpServers": {
+    "serpbit": {
+      "type": "http",
+      "url": "https://api.serpbit.com/mcp"
+    }
+  }
+}
