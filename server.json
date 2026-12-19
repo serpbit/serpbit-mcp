@@ -3,11 +3,13 @@
   "name": "com.serpbit/mcp",
   "title": "Serpbit",
   "description": "Google Search, Shopping, Maps and AI Mode as data, plus a stealth cloud browser, for AI agents.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "websiteUrl": "https://serpbit.com/docs/#mcp",
+  "repository": { "url": "https://github.com/serpbit/serpbit-mcp", "source": "github" },
   "icons": [
     { "src": "https://serpbit.com/favicon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] },
-    { "src": "https://serpbit.com/icon-192.png", "mimeType": "image/png", "sizes": ["192x192"] }
+    { "src": "https://serpbit.com/icon-192.png", "mimeType": "image/png", "sizes": ["192x192"] },
+    { "src": "https://serpbit.com/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }
   ],
   "remotes": [
     {
