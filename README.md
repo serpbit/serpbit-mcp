@@ -4,7 +4,7 @@ Google search results and a cloud browser as tools for AI agents. The server is 
 `https://api.serpbit.com/mcp` (Streamable HTTP) and install nothing. This repository has the connection examples, the
 registry manifest, a Gemini CLI extension and an agent skill. The server's code is not here.
 
-- Docs: https://serpbit.com/docs/#mcp
+- Docs: [serpbit.com/docs](https://serpbit.com/docs/?ref=github-serpbit-mcp#mcp)
 - Official MCP Registry: `com.serpbit/mcp`
 - Glama: https://glama.ai/mcp/connectors/com.serpbit/mcp
 
@@ -93,7 +93,7 @@ gemini extensions install https://github.com/serpbit/serpbit-mcp
 Kiro: [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=serpbit&config=%7B%22url%22%3A%22https%3A%2F%2Fapi.serpbit.com%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
 
 Clients that only start local commands over stdio (Cline, Claude Desktop's config file, older clients) can reach it
-through [mcp-remote](https://www.npmjs.com/package/mcp-remote) with a key from https://app.serpbit.com/keys:
+through [mcp-remote](https://www.npmjs.com/package/mcp-remote) with a key from [app.serpbit.com/keys](https://app.serpbit.com/keys?ref=github-serpbit-mcp):
 
 ```json
 {
@@ -122,8 +122,8 @@ npx skills add serpbit/serpbit-mcp
 
 Google tools cost what the API call of the same name costs. The free plan has 1,000 credits a month with no card; a
 results page is 1 credit, and a failed call is free. The browser is paid by traffic, from $2.19 a GB, with 1 GB free to
-try. Plans: https://serpbit.com/pricing/
+try. Plans: [serpbit.com/pricing](https://serpbit.com/pricing/?ref=github-serpbit-mcp)
 
 ## Support
 
-support@serpbit.com, or an issue in this repository. Privacy policy: https://serpbit.com/privacy/
+support@serpbit.com, or an issue in this repository. Privacy policy: [serpbit.com/privacy](https://serpbit.com/privacy/?ref=github-serpbit-mcp)
