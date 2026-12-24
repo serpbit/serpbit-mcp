@@ -18,25 +18,27 @@ Tool names here are the server's own. A client may show them with a prefix, such
 
 | The user wants | Tool | Cost |
 |---|---|---|
-| Web results for a question or a keyword | `google_search` | 1 credit a page |
-| News or recent events | `google_news` | 1 credit a page |
+| Web results for a question or a keyword | `google_search` | 3 credits a page, 1 with `light: true` |
+| News or recent events | `google_news` | 2 credits a page |
 | Google's written answer with the sites it cites | `google_ai_mode` | 2 credits an answer |
-| Products with prices and stores | `google_shopping` | 2 credits a page |
-| Every store's offer for one product | `google_shopping_product` | 1 credit |
-| Pictures | `google_images` | 2 credits a page |
-| Videos from any platform | `google_videos` | 1 credit a page |
-| Places of a kind in an area | `google_maps` | 1 credit a page |
+| Products with prices and stores | `google_shopping` | 5 credits a page |
+| Every store's offer for one product | `google_shopping_product` | 2 credits |
+| Pictures | `google_images` | 4 credits a page |
+| Videos from any platform | `google_videos` | 2 credits a page |
+| Places of a kind in an area | `google_maps` | 2 credits a page |
 | What people type around a phrase | `google_autocomplete` | 1 credit |
 | The real address behind a Google redirect link | `google_resolve_links` | free |
-| One page that blocks plain requests or needs JavaScript | `browser_fetch` | traffic |
-| Several steps on a site: click, type, sign in | `browser_open` and the other `browser_*` tools | traffic |
+| One page that blocks plain requests or needs JavaScript | `browser_fetch` | traffic, 10 credits a MB |
+| Several steps on a site: click, type, sign in | `browser_open` and the other `browser_*` tools | traffic, 10 credits a MB |
 
-A call that fails costs nothing. The free plan has 1,000 credits a month.
+A Google call that fails costs nothing. The free plan has 3,000 credits a month.
 
 ## Searching
 
 - Start with one page of `google_search`. It already carries the AI Overview when Google shows one, People also ask,
   top stories and the knowledge panel. Ask for more only when the answer isn't there.
+- `light: true` returns the organic results alone for 1 credit a page instead of 3. Use it when links and snippets are
+  enough. It can't be combined with `ai_overview: true` or a phone's `device`.
 - `content: N` also returns the main text of the first N result pages, 1 credit per page read. Use it when the snippets
   are too short to answer; it saves fetching those pages one by one.
 - `pages: N` returns pages 1 to N in one call. `start: 10` returns page 2 alone, `start: 20` page 3. The two don't
@@ -48,7 +50,8 @@ A call that fails costs nothing. The free plan has 1,000 credits a month.
 
 ## Search, AI Mode or Shopping
 
-- `google_search` answers with facts, sources and links. It is faster than AI Mode and costs 1 credit.
+- `google_search` answers with facts, sources and links. It is faster than AI Mode, and with
+  `light: true` it costs half as much.
 - `google_ai_mode` gives a written answer that pulls several sources together, and shows which sites Google's AI cites
   for a question. It takes 5 to 60 seconds and costs 2 credits. Set `location` for questions about things nearby.
 - `google_shopping` finds products and compares prices across stores. Pass a product's `product_id` to
@@ -82,4 +85,5 @@ page needs JavaScript. Pages that a search found can often be read in the same c
 - Chrome sessions solve Turnstile and reCAPTCHA v2 widgets by themselves. Call `browser_solve_captcha` only
   if the page check still reports one. For other challenges, or when the site needs the user's own login, give the user
   the live view link so they can take over.
-- The browser is billed by the traffic it moves, about 1 to 3 MB a page, and not in credits.
+- The browser is billed by the traffic it moves, about 1 to 3 MB a page: 10 credits a MB, after the account's free
+  traffic. A session is billed at least 1 MB, and at least 10 MB for each hour it is open, so close it when done.
