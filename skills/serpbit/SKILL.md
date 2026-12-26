@@ -64,9 +64,9 @@ A Google call that fails costs nothing. The free plan has 3,000 credits a month.
 
 Some links in a `google_search` or `google_news` answer still point at Google's redirect. The answer lists them in
 `links_pending` and ends with a `request_id`. Call `google_resolve_links` with that `request_id` and `wait: true` to get
-the real addresses. Google lets them through a few at a time, so most come back in 20 to 70 seconds. If the status is
-`pending`, call again after `retry_after` seconds. The call is free and the `request_id` works for 24 hours. Resolve
-links when the user needs the addresses, to open, cite or store them.
+the real addresses. Most come back in 20 to 70 seconds. If the status is `pending`, call again after `retry_after`
+seconds. The call is free and the `request_id` works for 24 hours. Resolve links when the user needs the addresses, to
+open, cite or store them.
 
 ## Browser
 
