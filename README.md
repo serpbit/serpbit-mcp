@@ -123,8 +123,8 @@ npx skills add serpbit/serpbit-mcp
 10,000 credits are $1. You buy them once, from $10, and they don't expire. The free plan has 3,000 credits a month with
 no card.
 
-- **Google tools** cost what the API call of the same name costs. A page of `google_search` is 3 credits, or 1 with
-  `light`, which returns the organic results alone. An AI Mode answer is 2. A failed call is free.
+- **Google tools** cost what the API call of the same name costs. A page of `google_search` is 3 credits, an AI
+  Mode answer 2. A failed call is free.
 - **The browser** spends the same credits by traffic: 10,000 a GB, after 1 GB free to try. A session is billed at least
   1 MB, and at least 10 MB for each hour it is open.
 

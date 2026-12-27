@@ -8,7 +8,7 @@ has 3,000 credits a month and needs no card.
 
 Which tool to call:
 
-- `google_search` for web results, 3 credits a page, or 1 with `light: true` when the organic results alone are enough.
+- `google_search` for web results, 3 credits a page.
   `content: 3` adds the text of the top three pages, 1 credit each.
 - `google_ai_mode` for Google's written answer with the sites it cites, 2 credits.
 - `google_news`, `google_shopping`, `google_shopping_product`, `google_images`, `google_videos`, `google_maps` and

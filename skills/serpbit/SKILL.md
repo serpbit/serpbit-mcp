@@ -18,7 +18,7 @@ Tool names here are the server's own. A client may show them with a prefix, such
 
 | The user wants | Tool | Cost |
 |---|---|---|
-| Web results for a question or a keyword | `google_search` | 3 credits a page, 1 with `light: true` |
+| Web results for a question or a keyword | `google_search` | 3 credits a page |
 | News or recent events | `google_news` | 2 credits a page |
 | Google's written answer with the sites it cites | `google_ai_mode` | 2 credits an answer |
 | Products with prices and stores | `google_shopping` | 5 credits a page |
@@ -37,8 +37,6 @@ A Google call that fails costs nothing. The free plan has 3,000 credits a month.
 
 - Start with one page of `google_search`. It already carries the AI Overview when Google shows one, People also ask,
   top stories and the knowledge panel. Ask for more only when the answer isn't there.
-- `light: true` returns the organic results alone for 1 credit a page instead of 3. Use it when links and snippets are
-  enough. It can't be combined with `ai_overview: true` or a phone's `device`.
 - `content: N` also returns the main text of the first N result pages, 1 credit per page read. Use it when the snippets
   are too short to answer; it saves fetching those pages one by one.
 - `pages: N` returns pages 1 to N in one call. `start: 10` returns page 2 alone, `start: 20` page 3. The two don't
@@ -50,8 +48,7 @@ A Google call that fails costs nothing. The free plan has 3,000 credits a month.
 
 ## Search, AI Mode or Shopping
 
-- `google_search` answers with facts, sources and links. It is faster than AI Mode, and with
-  `light: true` it costs half as much.
+- `google_search` answers with facts, sources and links. It is faster than AI Mode.
 - `google_ai_mode` gives a written answer that pulls several sources together, and shows which sites Google's AI cites
   for a question. It takes 5 to 60 seconds and costs 2 credits. Set `location` for questions about things nearby.
 - `google_shopping` finds products and compares prices across stores. Pass a product's `product_id` to
