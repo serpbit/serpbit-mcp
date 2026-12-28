@@ -74,7 +74,7 @@ page needs JavaScript. Pages that a search found can often be read in the same c
 
 - `browser_fetch` reads one page and returns Markdown with a page check that says whether the site's content or an
   anti-bot challenge came back. Nothing carries over to the next call. `wait: "networkidle"` helps on pages that keep
-  loading content. `engine: "auto"`, the default, picks the browser that passes the site.
+  loading content. With `engine: "auto"`, the default, Serpbit picks the browser for the site.
 - For several steps, `browser_open` starts a session and returns a `session_id` and a live view link. Then use
   `browser_navigate`, `browser_click` and `browser_type` with element numbers from the last page, `browser_snapshot` to
   read the page again and `browser_screenshot` for a picture. Call `browser_close` when done; an unused session ends
