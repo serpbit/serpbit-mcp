@@ -41,6 +41,21 @@ The browser: headful Chrome or Firefox on a residential connection in the countr
 
 `?tools=google_search,google_news` on the URL offers only the tools you list.
 
+## Try it without an account
+
+`https://api.serpbit.com/mcp/free` takes no key and no sign-in. In Claude Code:
+
+```sh
+claude mcp add --transport http serpbit-free https://api.serpbit.com/mcp/free
+```
+
+In Cursor, VS Code and other apps, use this URL in the examples below. It has `google_search`, one results page a call,
+and `google_resolve_links`. One IP address has 10 searches a day, counted from 00:00 UTC; everyone together has 500. The
+other tools need an account. [How the limits work](https://serpbit.com/docs/?ref=github-serpbit-mcp#mcp-free)
+
+Claude and ChatGPT on the web share a few IP addresses among all their users, so the 10 searches run out sooner there.
+Connect them as below and sign in.
+
 ## Connect
 
 Most apps sign in with OAuth: add the URL as a custom connector and allow access on the Serpbit page that opens. There

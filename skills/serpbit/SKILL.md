@@ -11,6 +11,8 @@ metadata:
 The tools come from Serpbit's hosted MCP server, `https://api.serpbit.com/mcp` (Streamable HTTP). It signs in with
 OAuth, or takes a key from https://app.serpbit.com/keys as `Authorization: Bearer <key>`. If none of the tools below are
 available, ask the user to add the server: https://github.com/serpbit/serpbit-mcp has the command for each client.
+Without an account, `https://api.serpbit.com/mcp/free` has `google_search` and `google_resolve_links`, 10 searches a day
+from one IP address.
 
 Tool names here are the server's own. A client may show them with a prefix, such as `mcp__serpbit__google_search`.
 
